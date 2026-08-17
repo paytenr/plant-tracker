@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family:  Helvetica, sans-serif;
+  background-color: antiquewhite;
+}
+
+.app {
+  min-height: 100vh;
+  text-align: center;
+  padding-top: 100px;
+}
+
+h1 {
+  font-size: 48px;
+  color: #415d47;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.add-button {
+  background-color: #4f8a5b;
+  color: white;
+  border: none;
+  padding: 18px 28px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add-button:hover {
+  background-color: #9ad58c;
+  color: aqua;
+}
+
+.plant-card {
+  background-color: white;
+  width: 300px;
+  padding: 25px;
+  border-radius: 15px;
+
+}
+
+.plant-card h2 {
+  color: #415d47;
+  font-size: 28px;
+}
+
+.plant-card h3 {
+  color: #4f8a5b;
+}
+
+.view-button {
+  background-color: #415d47;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.view-button:hover {
+  background-color: #9ad58c;
+}
+
+.ai-section {
+  background-color: #f1f7f1;
+  padding: 15px;
+  margin: 20px 0;
+  border-radius: 10px;
+}
+
+.health-section {
+  background-color: #faf5e8;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+.ai-section h3,
+.health-section h3 {
+  margin-top: 0;
+}
+
+.ai-section p {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.health-section p {
+  font-weight: bold;
+}
+
+.plant-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
